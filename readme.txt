@@ -1,5 +1,4 @@
 This is for testing webhook trigger
 gud mrng
 testing pulling 
-github webhook trigge
-hlo
+github webhook trigger
